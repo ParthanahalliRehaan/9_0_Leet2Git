@@ -24,6 +24,10 @@
     "self-dividing-numbers",
     "plus-one",
     "largest-number-at-least-twice-of-others",
-    "find-pivot-index"
+    "find-pivot-index",
+    "combinations",
+    "number-of-ways-to-rearrange-sticks-with-k-sticks-visible",
+    "pascals-triangle",
+    "permutation-sequence"
   ]
 }
