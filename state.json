@@ -28,6 +28,8 @@
     "combinations",
     "number-of-ways-to-rearrange-sticks-with-k-sticks-visible",
     "pascals-triangle",
-    "permutation-sequence"
+    "permutation-sequence",
+    "spiral-matrix",
+    "diagonal-traverse"
   ]
 }
