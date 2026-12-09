@@ -30,6 +30,8 @@
     "pascals-triangle",
     "permutation-sequence",
     "spiral-matrix",
-    "diagonal-traverse"
+    "diagonal-traverse",
+    "find-the-index-of-the-first-occurrence-in-a-string",
+    "add-binary"
   ]
 }
