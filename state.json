@@ -32,6 +32,7 @@
     "spiral-matrix",
     "diagonal-traverse",
     "find-the-index-of-the-first-occurrence-in-a-string",
-    "add-binary"
+    "add-binary",
+    "longest-common-prefix"
   ]
 }
